@@ -937,6 +937,21 @@
             "typeId": "7ba8-a64f-b5fb-8c3e",
             "typeName": "Load",
             "characteristics": [{"name": "Launch", "$text": "3", "typeId": "bcc4-f844-acff-aa94"}, {"name": "Special", "$text": "-", "typeId": "d3be-1a27-21ac-fb65"}]
+          },
+          {
+            "name": "Fire Ships",
+            "id": "b827-a5f1-1991-c1d1",
+            "hidden": false,
+            "typeId": "2011-41e1-9c7c-9e25",
+            "typeName": "Launch Asset",
+            "characteristics": [
+              {"name": "Thrust", "$text": "7\"", "typeId": "8c30-992b-18d3-9a9e"},
+              {"name": "Att", "$text": "4", "typeId": "09f1-844b-5ba1-7b58"},
+              {"name": "Lock", "$text": "5+", "typeId": "243e-e8ac-7e08-3636"},
+              {"name": "DMG", "$text": "1", "typeId": "1f0f-7a09-a26f-cccf"},
+              {"name": "Type", "$text": "K", "typeId": "1dc7-5577-b848-5b24"},
+              {"name": "Special", "$text": "-", "typeId": "9b33-7e68-b136-77db"}
+            ]
           }
         ]
       },

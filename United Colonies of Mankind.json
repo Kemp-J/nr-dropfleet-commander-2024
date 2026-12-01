@@ -188,6 +188,7 @@
       {"name": "T-Type Tugboats", "id": "ee03-5982-f3ca-0362", "hidden": false, "import": true, "targetId": "21c8-a67f-93e1-7b07", "type": "selectionEntry"},
       {"name": "EX-7 Packet Runner", "id": "4ea5-7ed4-ad34-a108", "hidden": false, "import": true, "targetId": "b6bf-c8ab-1240-e10f", "type": "selectionEntry"},
       {"name": "Kronos Barges", "id": "630d-e4d8-d07c-2796", "hidden": false, "import": true, "targetId": "0fe9-c9fb-f89d-699e", "type": "selectionEntry"},
+      {"name": "A.R.V. Kepler 9s", "id": "60d5-9f50-5dde-d734", "hidden": false, "import": true, "targetId": "f0f1-396c-619d-1383", "type": "selectionEntry"},
       {"name": "DH-Type Penal Transport", "id": "61d8-17e4-2d87-faa3", "hidden": false, "import": true, "targetId": "3c15-10cc-4cf2-7166", "type": "selectionEntry"},
       {"name": "Jah'tar Startrader", "id": "ff17-a3bf-0f6b-e55f", "hidden": false, "import": true, "targetId": "e1ee-f46b-05f3-54b2", "type": "selectionEntry"},
       {"name": "M-Type Barge", "id": "a6c1-ef68-42b0-93af", "hidden": false, "import": true, "targetId": "a1c6-c54a-4d36-5280", "type": "selectionEntry"},

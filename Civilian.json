@@ -10,7 +10,7 @@
     "library": true,
     "revision": 50,
     "type": "catalogue",
-    "publications": [{"name": "Civilian Ship Scenarios (261104)", "id": "1322-3c59-0db2-ee7c", "hidden": false, "shortName": "Civilian Ship Scenarios (261104)"}],
+    "publications": [{"name": "Civilian Ship Scenarios (261201)", "id": "1322-3c59-0db2-ee7c", "hidden": false, "shortName": "Civilian Ship Scenarios (261201)"}],
     "sharedRules": [
       {
         "name": "Acquired Fighters & Bombers",
@@ -59,6 +59,12 @@
         "name": "High Velocity Boarding Pods",
         "id": "8424-982e-0649-01d5",
         "description": "This Ship's Boarding Pods may be used against targets up to 6\" away.",
+        "hidden": false
+      },
+      {
+        "name": "Hubble Observation Craft",
+        "id": "96ab-147f-da4c-9dfb",
+        "description": "When assigning Weapons to targets, if a target is in Orbit and within 9\" of one or more Hubble Observation Craft, instead of their normal effects on Spikes and Signature:\n• Planetary Rings and Micrometeor Clouds have no effect on the target's Spikes and Signature.\n• Ignore the target's Spikes when attacking through Debris Fields.\nYou may remove a Wing of 4 or more Hubble Observation Craft at the end of the Asset Phase to Survey or Assess a Dropsite as if that Wing was a Capital Ship.",
         "hidden": false
       },
       {
@@ -1837,6 +1843,105 @@
         ]
       },
       {
+        "name": "A.R.V. Kepler 9s",
+        "id": "f0f1-396c-619d-1383",
+        "hidden": false,
+        "import": true,
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Group", "id": "f139-70ff-d796-bf32", "primary": false, "targetId": "default-category"},
+          {"name": "Medium Groups", "id": "72dc-7ffd-4b55-6f29", "primary": true, "targetId": "e555-ff57-c478-18cd"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {"childId": "header", "childName": "header", "field": "selections", "scope": "self", "shared": true, "type": "instanceOf", "value": 1},
+              {
+                "childId": "473d-151f-22a2-8892",
+                "childName": "Mercenary ships",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "equalTo",
+                "value": 0
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "A.R.V. Kepler 9",
+            "id": "2111-eca0-f504-3297",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "categoryLinks": [{"name": "Medium Ship", "id": "243c-0d0a-d591-2850", "primary": true, "targetId": "53c3-afc0-63ef-413a"}],
+            "constraints": [
+              {"id": "3374-4c09-5e36-93d8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b9b1-83dc-5540-f5bd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ],
+            "costs": [{"name": "pts", "typeId": "ab32-c9b6-10f3-cbdb", "value": 135}],
+            "entryLinks": [
+              {
+                "name": "Deterrence Missiles",
+                "id": "f69a-8590-e4a2-ffeb",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 1,
+                "targetId": "5fff-fd9a-a366-d530",
+                "type": "selectionEntry"
+              },
+              {
+                "name": "Disruptive Scanning Array",
+                "id": "6746-5da5-006b-c1d1",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 2,
+                "targetId": "cce2-51eb-4465-2b60",
+                "type": "selectionEntry"
+              },
+              {
+                "name": "Hubble Observation Craft",
+                "id": "1d44-84e9-5ff7-f7b7",
+                "hidden": false,
+                "import": true,
+                "sortIndex": 3,
+                "targetId": "698f-97b2-fdb9-9822",
+                "type": "selectionEntry"
+              }
+            ],
+            "infoLinks": [
+              {"name": "Mercenary (X)", "id": "ae09-f4b6-7135-756f", "hidden": false, "targetId": "6ae4-f6e8-dd08-6e7a", "type": "rule"},
+              {"name": "Hubble Observation Craft", "id": "7513-73eb-07cf-768e", "hidden": false, "targetId": "96ab-147f-da4c-9dfb", "type": "rule"}
+            ],
+            "profiles": [
+              {
+                "name": "A.R.V. Kepler 9",
+                "id": "72d8-082a-7171-843a",
+                "hidden": false,
+                "typeId": "8a2d-efd5-4b60-f4fa",
+                "typeName": "Ship",
+                "characteristics": [
+                  {"name": "Thrust", "$text": "8\"", "typeId": "d821-4294-3117-e8a6"},
+                  {"name": "Scan", "$text": "10\"", "typeId": "960a-5d0e-18c5-4310"},
+                  {"name": "Sig", "$text": "4\"", "typeId": "4feb-14c2-b1f1-9fa5"},
+                  {"name": "Hull", "$text": "11", "typeId": "5253-be1d-917b-17d9"},
+                  {"name": "ES", "$text": "5+", "typeId": "42ae-03c9-d0ff-61da"},
+                  {"name": "KS", "$text": "5+", "typeId": "a4d4-4c63-1848-24f8"},
+                  {"name": "BS", "$text": "6+", "typeId": "05b6-9825-68e8-4983"},
+                  {"name": "G", "$text": "1-2", "typeId": "32ce-7bbb-1d0f-8c80"},
+                  {"name": "Special", "$text": "Mercenary (All), Hubble Observation Craft", "typeId": "fdf5-89b6-e62e-570f"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
         "name": "DH-Type Penal Transport",
         "id": "3c15-10cc-4cf2-7166",
         "hidden": false,
@@ -3328,6 +3433,41 @@
         ]
       },
       {
+        "name": "Disruptive Scanning Array",
+        "id": "cce2-51eb-4465-2b60",
+        "collective": true,
+        "comment": "F/S 3/3+/0/E Crit-1 Pen Status",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "be0a-e188-8a43-d6dc", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "8d30-da78-ed98-4ede", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "infoLinks": [
+          {"name": "Critical-X", "id": "1195-15fa-3487-06bc", "hidden": false, "targetId": "7cc5-6830-9e54-6d11", "type": "rule"},
+          {"name": "Penetrator", "id": "c965-97f9-679c-becc", "hidden": false, "targetId": "fa34-1759-4681-18db", "type": "rule"},
+          {"name": "Status", "id": "361a-3611-d6af-6551", "hidden": false, "targetId": "ea58-a80c-c3de-e165", "type": "rule"}
+        ],
+        "profiles": [
+          {
+            "name": "Disruptive Scanning Array",
+            "id": "419b-f908-f261-03f4",
+            "hidden": false,
+            "typeId": "02b7-2433-f72f-d510",
+            "typeName": "Weapon",
+            "characteristics": [
+              {"name": "Arc", "$text": "F/S", "typeId": "7fb7-39ec-1352-3b97"},
+              {"name": "Att", "$text": "3", "typeId": "af4e-6eec-3cb5-5aae"},
+              {"name": "Lock", "$text": "3+", "typeId": "ddfe-5610-8f1a-650d"},
+              {"name": "DMG", "$text": "0", "typeId": "31b1-2e8b-0b99-b1c7"},
+              {"name": "Type", "$text": "E", "typeId": "8f83-3218-7832-0818"},
+              {"name": "Special", "$text": "Critical-1, Penetrator, Status", "typeId": "1e8b-4801-6eb9-f278"}
+            ]
+          }
+        ]
+      },
+      {
         "name": "Drag to Hell",
         "id": "f238-9c35-eae9-1c84",
         "collective": true,
@@ -3949,6 +4089,44 @@
             "typeId": "7ba8-a64f-b5fb-8c3e",
             "typeName": "Load",
             "characteristics": [{"name": "Launch", "$text": "4", "typeId": "bcc4-f844-acff-aa94"}, {"name": "Special", "$text": "-", "typeId": "d3be-1a27-21ac-fb65"}]
+          }
+        ]
+      },
+      {
+        "name": "Hubble Observation Craft",
+        "id": "698f-97b2-fdb9-9822",
+        "collective": true,
+        "comment": "2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "5336-ac18-f9c5-716a", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "2c11-c46f-842e-d0a9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "profiles": [
+          {
+            "name": "Hubble Observation Craft",
+            "id": "0d98-6a2c-6795-cd0b",
+            "hidden": false,
+            "typeId": "7ba8-a64f-b5fb-8c3e",
+            "typeName": "Load",
+            "characteristics": [{"name": "Launch", "$text": "2", "typeId": "bcc4-f844-acff-aa94"}, {"name": "Special", "$text": "-", "typeId": "d3be-1a27-21ac-fb65"}]
+          },
+          {
+            "name": "Hubble Observation Craft",
+            "id": "41bf-7e49-41e7-08c2",
+            "hidden": false,
+            "typeId": "2011-41e1-9c7c-9e25",
+            "typeName": "Launch Asset",
+            "characteristics": [
+              {"name": "Thrust", "$text": "9\"", "typeId": "8c30-992b-18d3-9a9e"},
+              {"name": "Att", "$text": "-", "typeId": "09f1-844b-5ba1-7b58"},
+              {"name": "Lock", "$text": "-", "typeId": "243e-e8ac-7e08-3636"},
+              {"name": "DMG", "$text": "-", "typeId": "1f0f-7a09-a26f-cccf"},
+              {"name": "Type", "$text": "-", "typeId": "1dc7-5577-b848-5b24"},
+              {"name": "Special", "$text": "This Asset counts as a Bomber.", "typeId": "9b33-7e68-b136-77db"}
+            ]
           }
         ]
       },
